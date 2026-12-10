@@ -102,9 +102,9 @@ Delete `src/content/photos/*.json`, `scripts/ingest/manifest.json`, `staging/`, 
 
 ## Version notes
 
-- Runs on **Node 24 / Astro 7 / exiftool-vendored 37** (upgraded 2026-08-27 from the old
+- Runs on **Node 26 / Astro 7 / exiftool-vendored 37** (upgraded 2026-08-27 from the old
   Node 20-pinned stack). `engines` requires Node ≥22.12; [.node-version](.node-version) pins
-  the Cloudflare Pages build to Node 24 — keep both in sync on future major bumps.
+  the Cloudflare Pages build to Node 26 (bumped from 24 on 2026-12-09) — keep both in sync on future major bumps.
 - Licensed AGPL-3.0 (see [LICENSE](LICENSE)); photographs are all rights reserved.
 
 ## How it stays fast
