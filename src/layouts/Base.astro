@@ -8,13 +8,22 @@ interface Props {
   title?: string;
   description?: string;
   ogImage?: string | undefined;
+  noindex?: boolean;
 }
 
-const { title, description = SITE.description, ogImage } = Astro.props;
+const { title, description = SITE.description, ogImage, noindex = false } = Astro.props;
 const pageTitle = title ? `${title} — ${SITE.name}` : SITE.title;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImageAbs = ogImage ? new URL(ogImage, Astro.site).href : undefined;
 const path = Astro.url.pathname.replace(/\/$/, '');
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: SITE.name,
+  url: Astro.site?.href,
+  jobTitle: 'Photographer',
+  sameAs: SITE.socials.map((s) => s.href),
+};
 const isActive = (href: string) => path.startsWith(href.replace(/\/$/, ''));
 ---
 
@@ -25,6 +34,8 @@ const isActive = (href: string) => path.startsWith(href.replace(/\/$/, ''));
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    {path === '' && <script type="application/ld+json" set:html={JSON.stringify(person)} />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="generator" content={Astro.generator} />

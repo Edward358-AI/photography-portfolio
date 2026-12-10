@@ -7,7 +7,7 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   site: 'https://edj-photo.com',
   output: 'static',
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !/\/prints\/(thanks|error)\/$/.test(page) })],
   vite: {
     plugins: [tailwindcss()],
   },
