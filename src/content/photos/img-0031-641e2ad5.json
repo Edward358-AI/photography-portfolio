@@ -1,0 +1,38 @@
+{
+  "title": "Delta A321 Overhead in the Clouds",
+  "alt": "A Delta Airbus A321 seen directly from below, flying straight overhead against wispy white clouds and blue sky.",
+  "date": "2026-10-09T15:53:15.810Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 3094,
+    "height": 3867,
+    "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwBQCdASoYAB4APzmGuFOvKSUisBgMAeAnCWMAyJgNyfPCV92Wm4aN1XxIQHfCFdXOAAD+gTpa1PnpnngcR01qGdj0owe7nvzJCQnUw+kuso0vBN221aeMaIy08r1T6kiGe4NJVJNssT1oe6yQAA==",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-0031-641e2ad5/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0031-641e2ad5/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-0031-641e2ad5/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0031-641e2ad5/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-0031-641e2ad5/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0031-641e2ad5/1920.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "EF70-300mm f/4-5.6 IS USM",
+    "focalLength": "130mm",
+    "aperture": "f/5.6",
+    "shutterSpeed": "1/1600s",
+    "iso": 100
+  },
+  "tags": []
+}

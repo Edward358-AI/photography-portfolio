@@ -1,0 +1,43 @@
+{
+  "title": "U-2 Dragon Lady Overhead",
+  "alt": "A U-2 spy plane flying overhead in silhouette, its long straight wings spread against a light grey gradient.",
+  "date": "2026-10-11T00:36:19.000Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 4902,
+    "height": 7352,
+    "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACwBQCdASoYACQAPyl6tFOuLaUiurZoAcAlCWkAADzMz0IJyVEIHHPvg2TYNg7ogPsAwbO9OgAA/up5xAS1cZS98lTefaO2I5tx3q/OG0UfAOy51WNpZH1cF+pdYQkUAAA=",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-2952-eb30aa6d/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-2952-eb30aa6d/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-2952-eb30aa6d/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-2952-eb30aa6d/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-2952-eb30aa6d/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-2952-eb30aa6d/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-2952-eb30aa6d/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-2952-eb30aa6d/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "247mm",
+    "aperture": "f/5.6",
+    "shutterSpeed": "1/2000s",
+    "iso": 250
+  },
+  "tags": []
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Golden Underside on Approach",
+  "alt": "A narrow-body airliner on approach with landing gear down, its underside lit golden by low sun against a deep blue sky.",
+  "date": "2026-08-23T23:46:38.850Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 9096,
+    "height": 6064,
+    "lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAABwAwCdASoYABAAPzmGulQvKSWjMAgB4CcJQBOgBDrWG5sxYBgA/c5UcqX3fUYQYDmi8GzMwqEy/QvKqhq7AAAA",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-0822-41ce8355/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0822-41ce8355/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-0822-41ce8355/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0822-41ce8355/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-0822-41ce8355/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0822-41ce8355/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-0822-41ce8355/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0822-41ce8355/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "EF70-300mm f/4-5.6 IS USM",
+    "focalLength": "85mm",
+    "aperture": "f/6.3",
+    "shutterSpeed": "1/200s",
+    "iso": 200
+  },
+  "tags": []
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Crossing Smoke Trails",
+  "alt": "Black-and-white shot of four jets crossing paths, their smoke trails intersecting in an overcast sky.",
+  "date": "2025-10-10T03:12:10.770Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 4544,
+    "height": 2556,
+    "lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAQAwCdASoYAA0APzmGulO0qSWisAgCkCcJaQAAO1fDKyAA/QX93qpmVtWcNchVcUAAAA==",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-3191-59048313/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3191-59048313/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-3191-59048313/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3191-59048313/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-3191-59048313/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3191-59048313/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-3191-59048313/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3191-59048313/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "289mm",
+    "aperture": "f/6.3",
+    "shutterSpeed": "1/2500s",
+    "iso": 250
+  },
+  "tags": []
+}

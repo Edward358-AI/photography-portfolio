@@ -1,0 +1,43 @@
+{
+  "title": "Frenchbee Evening Landing",
+  "alt": "French Bee Airbus A350 touching down at dusk, its blue and white livery lit against a motion-blurred runway",
+  "date": "2025-11-01T06:30:28.770Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 5258,
+    "height": 2958,
+    "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAwCdASoYAA0APzmGulOvKSWisAgB4CcJYwC06CHYDcJdJ2XUAAD+nQrPSO8PXq5vRK35d/M4CL+hCpw6hMoNGTHAoAAA",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-5750-enhanced-nr-218e4c73/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-5750-enhanced-nr-218e4c73/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-5750-enhanced-nr-218e4c73/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-5750-enhanced-nr-218e4c73/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-5750-enhanced-nr-218e4c73/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-5750-enhanced-nr-218e4c73/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-5750-enhanced-nr-218e4c73/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-5750-enhanced-nr-218e4c73/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "340mm",
+    "aperture": "f/6.3",
+    "shutterSpeed": "1/20s",
+    "iso": 640
+  },
+  "tags": []
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Snowbirds Climbing in Formation",
+  "alt": "The Canadian Snowbirds climbing in tight formation, red-and-white jets trailing white smoke against a deep blue sky.",
+  "date": "2025-10-10T03:01:52.470Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 1989,
+    "height": 2984,
+    "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwBQCdASoYACQAPx14sVOtJ6SiurmYAaAjiWUAtsgh362K0ynNleUEsinscN+wHwJTA/In1aJMAAD+wzLgEvfOeC7IcR1ix4q3JIWn8xiIaaZDXuxf/7udmMq9vgL1bA0l8vdmC8CZJxNrtZLHOAAA",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-3094-00cd16f6/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3094-00cd16f6/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-3094-00cd16f6/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3094-00cd16f6/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-3094-00cd16f6/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3094-00cd16f6/1920.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "370mm",
+    "aperture": "f/7.1",
+    "shutterSpeed": "1/2500s",
+    "iso": 320
+  },
+  "tags": []
+}

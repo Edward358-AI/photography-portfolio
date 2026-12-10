@@ -1,0 +1,43 @@
+{
+  "title": "Four L-39s in Formation",
+  "alt": "Four L-39 jets flying in a tight diamond formation, silhouetted against a blue sky with soft clouds.",
+  "date": "2026-10-10T01:09:25.790Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 4115,
+    "height": 2743,
+    "lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAwCdASoYABAAPzmGulQvKSWjMAgB4CcJQBYdg9BXyvvPaftfwAD8XVPivxw6pFpr1FFPgTCimLxt9Ibr+3bO5qAAAA==",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-0531-dd1e7025/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0531-dd1e7025/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-0531-dd1e7025/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0531-dd1e7025/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-0531-dd1e7025/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0531-dd1e7025/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-0531-dd1e7025/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0531-dd1e7025/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "EF70-300mm f/4-5.6 IS USM",
+    "focalLength": "135mm",
+    "aperture": "f/5.6",
+    "shutterSpeed": "1/1250s",
+    "iso": 100
+  },
+  "tags": []
+}

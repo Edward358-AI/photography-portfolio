@@ -1,0 +1,43 @@
+{
+  "title": "SWISS 777 Golden Departure",
+  "alt": "A SWISS Boeing 777 lifting off at sunset, gear still down, against a warm orange sky with distant hills.",
+  "date": "2026-08-02T08:06:30.120Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 5192,
+    "height": 2596,
+    "lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAwCdASoYAAwAPzmIulQvKSWjMAgB4CcJZACdMoADTceC+Psp4wAA/o6M5XmeaX+48Ug5H+9H0Oo6wClPI4z37ApAAA==",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-0265-d7a406de/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0265-d7a406de/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-0265-d7a406de/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0265-d7a406de/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-0265-d7a406de/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0265-d7a406de/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-0265-d7a406de/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0265-d7a406de/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "EF70-300mm f/4-5.6 IS USM",
+    "focalLength": "70mm",
+    "aperture": "f/11",
+    "shutterSpeed": "1/60s",
+    "iso": 320
+  },
+  "tags": []
+}

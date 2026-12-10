@@ -1,0 +1,43 @@
+{
+  "title": "United 787 Wing and Engine",
+  "alt": "A close, low view of a United Boeing 787 under tow on the ramp, its curved wing, blue engine nacelle and main gear filling the frame.",
+  "date": "2026-10-09T23:48:19.440Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 6000,
+    "height": 4000,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoYABAAPzmIuVOvKSWisAgB4CcJQBWAA76ZDmPQuPB+AAD8XJ6ghRX4nQvyBo4CGuwGvg7powlJ3nDCIiCUKrO5D656nAns0ewf7HjDgAA=",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-9903-f719d82f/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-9903-f719d82f/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-9903-f719d82f/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-9903-f719d82f/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-9903-f719d82f/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-9903-f719d82f/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-9903-f719d82f/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-9903-f719d82f/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "EF70-300mm f/4-5.6 IS USM",
+    "focalLength": "70mm",
+    "aperture": "f/5.6",
+    "shutterSpeed": "1/800s",
+    "iso": 100
+  },
+  "tags": []
+}

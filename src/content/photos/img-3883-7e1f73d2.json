@@ -1,0 +1,38 @@
+{
+  "title": "F-22 Flare Cascade",
+  "alt": "Black-and-white shot of an F-22 Raptor pulling away below a cascading curtain of flare smoke trails.",
+  "date": "2026-10-10T17:52:44.310Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 3514,
+    "height": 5270,
+    "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwBACdASoYACQAPzmAulOvJ6WoMBqqqeAnCWkAAC7Zk8PoB/led9QYw4FeAAD+0C2O/2Uc7dOk16sSSXjcftghW/iwxw8SMBDFohnYclp9Tvjq/xHF/dP/vxEAAA==",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-3883-7e1f73d2/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3883-7e1f73d2/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-3883-7e1f73d2/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3883-7e1f73d2/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-3883-7e1f73d2/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3883-7e1f73d2/1920.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "229mm",
+    "aperture": "f/8",
+    "shutterSpeed": "1/2500s",
+    "iso": 1250
+  },
+  "tags": []
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Southwest Overhead",
+  "alt": "A Southwest Airlines Boeing 737 in the blue Heart livery climbing directly overhead against a pale gradient sky.",
+  "date": "2026-08-24T07:04:31.830Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 1934,
+    "height": 2901,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABwBACdASoYACQAPzGItlOuqiUitVgIAdAmCWUAxkAWZwoZgH0OQ80k2GldAAD+4tQNbLPED5/Ssh6eXtXB7AihCOn0zejyN0VMcQC2gaJcjNuuAAA=",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-0704-c76c630a/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0704-c76c630a/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-0704-c76c630a/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0704-c76c630a/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-0704-c76c630a/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0704-c76c630a/1920.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "RF16mm F2.8 STM",
+    "focalLength": "16mm",
+    "aperture": "f/7.1",
+    "shutterSpeed": "1/640s",
+    "iso": 250
+  },
+  "tags": []
+}

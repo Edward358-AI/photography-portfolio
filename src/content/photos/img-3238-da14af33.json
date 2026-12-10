@@ -1,0 +1,43 @@
+{
+  "title": "T-33 Smoke Trail",
+  "alt": "A silver T-33 Shooting Star with yellow bands trailing smoke across a deep blue sky, framed by out-of-focus leaves on the right.",
+  "date": "2026-10-11T00:49:51.690Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 4322,
+    "height": 3241,
+    "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQBACdASoYABIAPy1+uFOuqCWisAwB0CWJQBdgAgMZZ7VZyzeixKXMAAD+uUQDpSyJ66/ZL7ZImz+jqwRiBbrBv86epTt2XrMHaE27lT3nVc1JfFvjSQAA",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-3238-da14af33/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3238-da14af33/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-3238-da14af33/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3238-da14af33/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-3238-da14af33/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3238-da14af33/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-3238-da14af33/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3238-da14af33/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "229mm",
+    "aperture": "f/6.3",
+    "shutterSpeed": "1/2000s",
+    "iso": 320
+  },
+  "tags": []
+}

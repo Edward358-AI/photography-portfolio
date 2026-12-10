@@ -1,0 +1,38 @@
+{
+  "title": "Waiting on the BART Platform",
+  "alt": "A BART platform with a train stopped alongside, a parent with a stroller at the far end in bright backlight, tiled floor leading into the frame.",
+  "date": "2026-10-03T02:08:17.520Z",
+  "category": "street",
+  "featured": false,
+  "image": {
+    "width": 2593,
+    "height": 3889,
+    "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABwBgCdASoYACQAPzl+t1OvJ6UitVgIAeAnCWcAyJgWa5A08bZ6VOwYQUDBJSReF7joc6KbBRUaQ9KB74AA/r0DZyppnG+1Ef8IV1geXUPK0bGfNrjMTX892vP5NK8cBvsZN0YbR1lV5RwAfWKxeETpg0bK2QLR0GhjD00Pe7NlHYfEZdnX5FrAQAA=",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-1775-cd6e8b3b/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-1775-cd6e8b3b/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-1775-cd6e8b3b/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-1775-cd6e8b3b/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-1775-cd6e8b3b/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-1775-cd6e8b3b/1920.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "17.0-50.0 mm",
+    "focalLength": "50mm",
+    "aperture": "f/2.8",
+    "shutterSpeed": "1/800s",
+    "iso": 160
+  },
+  "tags": []
+}

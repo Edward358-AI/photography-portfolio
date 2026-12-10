@@ -1,0 +1,43 @@
+{
+  "title": "F-22 Vertical with Vapor Trails",
+  "alt": "An F-22 Raptor climbing straight up seen from above, thin white vapor trails streaming from its wingtips against a dark-to-white gradient.",
+  "date": "2026-10-10T17:48:54.160Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 5316,
+    "height": 7976,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoYACQAPzWGt1OvKaWisAqp4CaJZwDK8DAd6u4vCKaYAP7t2P5bfeLdDheJsmHKqcckzTI9lOKSr8TIF/NcnVZh5s/gzVLnL6+0N9AA",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-3764-8d963c78/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3764-8d963c78/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-3764-8d963c78/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3764-8d963c78/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-3764-8d963c78/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3764-8d963c78/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-3764-8d963c78/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3764-8d963c78/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "150mm",
+    "aperture": "f/8",
+    "shutterSpeed": "1/4000s",
+    "iso": 800
+  },
+  "tags": []
+}

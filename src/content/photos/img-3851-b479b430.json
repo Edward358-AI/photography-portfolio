@@ -1,0 +1,43 @@
+{
+  "title": "F-22 Underside Close-Up",
+  "alt": "A close view of an F-22 Raptor banking overhead, its grey angular underside and closed weapons bay doors against a blue gradient sky.",
+  "date": "2026-10-10T17:50:42.700Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 7408,
+    "height": 4940,
+    "lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQBACdASoYABAAPzmIulQvKSWjMAgB4CcJZQCw7CHn6RVrIm6wvZjiQAD+zWwdEs1hK2cwWuAtda1r79vTzrzhvt0T2Dv1wAA=",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-3851-b479b430/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3851-b479b430/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-3851-b479b430/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3851-b479b430/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-3851-b479b430/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3851-b479b430/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-3851-b479b430/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3851-b479b430/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "198mm",
+    "aperture": "f/8",
+    "shutterSpeed": "1/2500s",
+    "iso": 500
+  },
+  "tags": []
+}

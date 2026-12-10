@@ -1,0 +1,38 @@
+{
+  "title": "United 737 Taxi at Dusk",
+  "alt": "A United Boeing 737 taxiing away on a dark ramp under a pastel pink-and-orange dusk sky with purple clouds.",
+  "date": "2026-07-24T08:22:26.270Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 3748,
+    "height": 5622,
+    "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQBACdASoYACQAPzGIuFOuqaWitVgIAdAmCUAZGoKF3TjygoYnCtNagyeGjUmvEAD90kM8aaBnrlsdoisnnJeR60GI3fcdGacmFqZ5FzQuTOIa74+ClTogYNSJddqgrwZWADAOf5wmGoAA",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-9721-513b87fe/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-9721-513b87fe/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-9721-513b87fe/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-9721-513b87fe/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-9721-513b87fe/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-9721-513b87fe/1920.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "EF70-300mm f/4-5.6 IS USM",
+    "focalLength": "70mm",
+    "aperture": "f/5",
+    "shutterSpeed": "1/160s",
+    "iso": 160
+  },
+  "tags": []
+}

@@ -1,0 +1,43 @@
+{
+  "title": "T-33 in Monochrome",
+  "alt": "Black-and-white shot of a T-33 Shooting Star with USAF markings and tip tanks, flying level in a vignetted grey sky.",
+  "date": "2026-10-10T16:53:32.740Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 9172,
+    "height": 6114,
+    "lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAwCdASoYABAAPzmOvlOvKqcisAgB4CcJaQAAUkhK1/iX+/2MgAD+ueBVnGxixY9+HkYDFQfXi9K0AAA=",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-3282-bfb7bf97/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3282-bfb7bf97/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-3282-bfb7bf97/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3282-bfb7bf97/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-3282-bfb7bf97/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3282-bfb7bf97/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-3282-bfb7bf97/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3282-bfb7bf97/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "150mm",
+    "aperture": "f/5",
+    "shutterSpeed": "1/2000s",
+    "iso": 160
+  },
+  "tags": []
+}

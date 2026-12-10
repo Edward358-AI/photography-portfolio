@@ -1,0 +1,43 @@
+{
+  "title": "Fleet Week Cruiser on the Bay",
+  "alt": "A Navy guided-missile cruiser on San Francisco Bay with sailors lining the rails, under low grey clouds with the Marin hills behind.",
+  "date": "2026-10-08T15:21:59.390Z",
+  "category": "street",
+  "featured": false,
+  "image": {
+    "width": 5521,
+    "height": 3106,
+    "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAwCdASoYAA0ALvmczmclLy8vDwD4SygABct74FP48E6AAP68nDUww8jlQ5GIXMlSSWQ/YeeUoOM0Wh7REtcf0pREAAAA",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-2040-abac9c09/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-2040-abac9c09/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-2040-abac9c09/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-2040-abac9c09/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-2040-abac9c09/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-2040-abac9c09/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-2040-abac9c09/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-2040-abac9c09/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "EF70-300mm f/4-5.6 IS USM",
+    "focalLength": "95mm",
+    "aperture": "f/6.3",
+    "shutterSpeed": "1/640s",
+    "iso": 100
+  },
+  "tags": []
+}

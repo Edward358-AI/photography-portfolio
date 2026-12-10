@@ -1,0 +1,43 @@
+{
+  "title": "United 777 Climbing Into the Clouds",
+  "alt": "United Boeing 777 climbing steeply, seen from below, against deep blue sky and billowing white clouds",
+  "date": "2026-10-11T03:05:03.070Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 10002,
+    "height": 6652,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYABAAPzmEuVOvKKWisAgB4CcJYgCdMoACI1tam0CoZjAA/F2mk2VWmHZ50iJO9Ru5stW3IiGs3C/+9yoUvE3tD4Gd0ZEjXlzfUhAA",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-4744-84120219/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-4744-84120219/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-4744-84120219/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-4744-84120219/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-4744-84120219/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-4744-84120219/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-4744-84120219/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-4744-84120219/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "150mm",
+    "aperture": "f/8",
+    "shutterSpeed": "1/3200s",
+    "iso": 800
+  },
+  "tags": []
+}

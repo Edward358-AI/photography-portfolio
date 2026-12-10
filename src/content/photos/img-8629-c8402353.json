@@ -1,0 +1,43 @@
+{
+  "title": "Singapore A350 Departure",
+  "alt": "A Singapore Airlines Airbus A350 lifting off past a hangar, panned with a blurred foreground and hills under a blue sky.",
+  "date": "2026-07-11T00:31:29.080Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 4291,
+    "height": 2861,
+    "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoYABAAPzmQvlWvKqajMAgB4CcJQBOmXkBhZUPHYDvfiIAAyybm1PY0IjHvjp76mm5Y7zAlLBkACHjz4CrxPYza0NdF8jGAAAA=",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-8629-c8402353/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-8629-c8402353/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-8629-c8402353/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-8629-c8402353/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-8629-c8402353/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-8629-c8402353/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-8629-c8402353/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-8629-c8402353/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "EF70-300mm f/4-5.6 IS USM",
+    "focalLength": "90mm",
+    "aperture": "f/29",
+    "shutterSpeed": "1/60s",
+    "iso": 125
+  },
+  "tags": []
+}

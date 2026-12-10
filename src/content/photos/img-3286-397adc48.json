@@ -1,0 +1,43 @@
+{
+  "title": "T-33 Vertical",
+  "alt": "A T-33 Shooting Star with yellow bands and a checkered tail climbing nearly vertical against a white-to-dark-blue gradient.",
+  "date": "2026-10-10T16:53:36.500Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 5368,
+    "height": 8052,
+    "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAwCdASoYACQAPymCtFO8KSUkNUgDgCUJZwDKeCzaynaVyd+tx4wAAP7epXsYRK7rnuT+CacvjatCPE5wO0sHb9tyixBUuqhPtT6tz7DUq5rZJqAAAA==",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-3286-397adc48/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3286-397adc48/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-3286-397adc48/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3286-397adc48/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-3286-397adc48/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3286-397adc48/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-3286-397adc48/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3286-397adc48/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "213mm",
+    "aperture": "f/5.6",
+    "shutterSpeed": "1/2000s",
+    "iso": 250
+  },
+  "tags": []
+}

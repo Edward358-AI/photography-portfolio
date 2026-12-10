@@ -1,0 +1,43 @@
+{
+  "title": "The Dark Underside of the Delta",
+  "alt": "Straight-up view of the dark navy belly of a Delta jet on approach, DELTA titles running along the fuselage and landing gear extended against a deep blue sky",
+  "date": "2026-08-24T06:51:58.000Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 5846,
+    "height": 5846,
+    "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADwBACdASoYABgAPzmUwFmvKiajqAgB4CcJZgCdAAtZZ+FGffWMNwCsZ9HR0vV5AAAA9yF95ddq6l3Ywt56z4V9XKcJmVwdf4QQKlD+RbwWcobfv8tsoBrgIjo+t2Gy+sTwGAu1LrvEPJx62maYwV4HU1jmXnt90+f+MRzy2XG+txIcdf1nNUV0ESL4yQFcMQRIAAAA",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-0572-ca607e32/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0572-ca607e32/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-0572-ca607e32/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0572-ca607e32/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-0572-ca607e32/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0572-ca607e32/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-0572-ca607e32/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0572-ca607e32/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "EF70-300mm f/4-5.6 IS USM",
+    "focalLength": "70mm",
+    "aperture": "f/4",
+    "shutterSpeed": "1/4000s",
+    "iso": 800
+  },
+  "tags": []
+}

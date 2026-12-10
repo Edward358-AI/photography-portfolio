@@ -1,0 +1,43 @@
+{
+  "title": "Hawaiian Under Purple Clouds",
+  "alt": "A Hawaiian Airlines Airbus A321neo on the runway at SFO with the bay in front and the hills behind, under purple clouds in a golden sunset sky.",
+  "date": "2025-10-09T22:15:24.690Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 5348,
+    "height": 3008,
+    "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoYAA4APzmGu1QvKSYjMAgB4CcJYgCdACGqh91j8IbbngAA3jI0Us5PgsEsXv7Oi2TbqpcsUO6wl27XngkSwuHEoDoaZU0QAAA=",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-3337-enhanced-nr-f6a79d42/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3337-enhanced-nr-f6a79d42/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-3337-enhanced-nr-f6a79d42/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3337-enhanced-nr-f6a79d42/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-3337-enhanced-nr-f6a79d42/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3337-enhanced-nr-f6a79d42/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-3337-enhanced-nr-f6a79d42/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3337-enhanced-nr-f6a79d42/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "EF70-300mm f/4-5.6 IS USM",
+    "focalLength": "210mm",
+    "aperture": "f/11",
+    "shutterSpeed": "1/500s",
+    "iso": 800
+  },
+  "tags": []
+}

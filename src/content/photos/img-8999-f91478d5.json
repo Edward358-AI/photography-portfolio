@@ -1,0 +1,43 @@
+{
+  "title": "Delta A220 Banking",
+  "alt": "A Delta Airbus A220 banking toward the camera, close enough to fill the frame, against a moody blue sky.",
+  "date": "2026-07-10T17:57:48.050Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 7144,
+    "height": 4764,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoYABAAPzmQvlWvKqajMAgB4CcJQBYdg8wisacP1wcqwAD8WloyORtU5gn9qDgnj3BOxuoogM1RGu/EFq2/6ourciPBnxCIr/yXYLoAAAA=",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-8999-f91478d5/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-8999-f91478d5/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-8999-f91478d5/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-8999-f91478d5/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-8999-f91478d5/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-8999-f91478d5/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-8999-f91478d5/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-8999-f91478d5/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "EF70-300mm f/4-5.6 IS USM",
+    "focalLength": "105mm",
+    "aperture": "f/7.1",
+    "shutterSpeed": "1/1250s",
+    "iso": 100
+  },
+  "tags": []
+}

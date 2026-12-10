@@ -1,0 +1,43 @@
+{
+  "title": "Virgin Atlantic 787 at Golden Hour",
+  "alt": "A Virgin Atlantic Boeing 787 rolling along the runway in warm golden light, with the bay in the foreground.",
+  "date": "2025-11-01T05:46:46.870Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 9318,
+    "height": 4659,
+    "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAwCdASoYAAwAPzmMu1SvKaYjMAgB4CcJYgCdAB5UAkhVFy/JmADKkfAj1t/pqvG1W1oI/QmEQn/SDOjY+dCF+qQMcgAA",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-5525-a30c430e/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-5525-a30c430e/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-5525-a30c430e/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-5525-a30c430e/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-5525-a30c430e/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-5525-a30c430e/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-5525-a30c430e/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-5525-a30c430e/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "289mm",
+    "aperture": "f/20",
+    "shutterSpeed": "1/30s",
+    "iso": 100
+  },
+  "tags": []
+}

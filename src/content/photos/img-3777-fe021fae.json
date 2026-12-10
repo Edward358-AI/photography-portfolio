@@ -1,0 +1,38 @@
+{
+  "title": "F-22 Centered",
+  "alt": "A small F-22 Raptor centered in the frame, seen nose-on from above against a white-to-black vertical gradient.",
+  "date": "2026-10-10T17:49:03.920Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 3582,
+    "height": 5372,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQBACdASoYACQAPyV8sVOuKCSkNUgBwCSJZQDKtCzasEbT7A72vhvw8AD+6myfwo/rY2ARHobCToNKcyjEzpHwyyMT8e1S5+B4FupFOmDdQAAA",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-3777-fe021fae/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3777-fe021fae/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-3777-fe021fae/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3777-fe021fae/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-3777-fe021fae/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3777-fe021fae/1920.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "313mm",
+    "aperture": "f/8",
+    "shutterSpeed": "1/4000s",
+    "iso": 640
+  },
+  "tags": []
+}

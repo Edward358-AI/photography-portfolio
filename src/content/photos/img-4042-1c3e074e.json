@@ -1,0 +1,43 @@
+{
+  "title": "Heritage Flight: F-22 and P-51",
+  "alt": "An F-22 Raptor and a red-and-silver P-51 Mustang flying in close formation for the Heritage Flight against a grey gradient sky.",
+  "date": "2026-10-11T02:02:29.290Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 6266,
+    "height": 4178,
+    "lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAABwAwCdASoYABAAPzmMu1SvKaYjMAgB4CcJZQAAW9nzGlkZR4AA/sSKwkpmQhl1afRKfl3+aY2CFVSJcGMAAA==",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-4042-1c3e074e/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-4042-1c3e074e/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-4042-1c3e074e/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-4042-1c3e074e/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-4042-1c3e074e/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-4042-1c3e074e/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-4042-1c3e074e/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-4042-1c3e074e/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "340mm",
+    "aperture": "f/8",
+    "shutterSpeed": "1/2500s",
+    "iso": 500
+  },
+  "tags": []
+}

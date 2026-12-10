@@ -1,0 +1,43 @@
+{
+  "title": "Frontier Through the Haze",
+  "alt": "A Frontier Airbus with its animal tail climbing out trailing dark exhaust, against a teal-to-yellow gradient sky.",
+  "date": "2026-07-24T00:08:26.040Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 9622,
+    "height": 6414,
+    "lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAABQAwCdASoYABAALvmczmclLy8vDwD4SyAFR6G3le4Qpl/lQAD+u+n2pUaqwyMQ8JzlJXOeSJgyuR9xXRqAAA==",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-9632-d52783e2/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-9632-d52783e2/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-9632-d52783e2/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-9632-d52783e2/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-9632-d52783e2/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-9632-d52783e2/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-9632-d52783e2/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-9632-d52783e2/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "EF70-300mm f/4-5.6 IS USM",
+    "focalLength": "130mm",
+    "aperture": "f/5",
+    "shutterSpeed": "1/1000s",
+    "iso": 400
+  },
+  "tags": []
+}

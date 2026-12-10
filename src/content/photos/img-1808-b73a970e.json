@@ -1,0 +1,43 @@
+{
+  "title": "BART Train in Motion",
+  "alt": "A BART train pulling into a station, panned so the train is sharp while the platform and signs blur past.",
+  "date": "2026-10-02T18:09:42.740Z",
+  "category": "street",
+  "featured": false,
+  "image": {
+    "width": 5247,
+    "height": 2186,
+    "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAwCdASoYAAoAPzmMvlUvKaajMAgB4CcJZwDA3B4I+0kzeX1nQAAA2k+44vu88I2vP3a9AKcm8bE3pDldXUBAHwTvdDw/KLAAAA==",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-1808-b73a970e/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-1808-b73a970e/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-1808-b73a970e/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-1808-b73a970e/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-1808-b73a970e/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-1808-b73a970e/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-1808-b73a970e/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-1808-b73a970e/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "17.0-50.0 mm",
+    "focalLength": "18mm",
+    "aperture": "f/18",
+    "shutterSpeed": "1/60s",
+    "iso": 100
+  },
+  "tags": []
+}

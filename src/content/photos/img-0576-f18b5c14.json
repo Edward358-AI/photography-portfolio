@@ -1,0 +1,43 @@
+{
+  "title": "Delta Belly Banking",
+  "alt": "Close-up of a Delta Airbus jet banking overhead, its dark blue belly with the DELTA lettering, wings and engines filling the frame against a blue sky.",
+  "date": "2026-08-23T22:51:58.680Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 5584,
+    "height": 3141,
+    "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoYAA0APzmIulQvKSWjMAgB4CcJQBWABFa4EFeshQijIiBkAP11LtcF/9Kr3h12LBioQT87cnzM9RB4UzCCgOQb58Zct8klChKuN/wXakUC0ie7AAA=",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-0576-f18b5c14/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0576-f18b5c14/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-0576-f18b5c14/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0576-f18b5c14/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-0576-f18b5c14/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0576-f18b5c14/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-0576-f18b5c14/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-0576-f18b5c14/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "EF70-300mm f/4-5.6 IS USM",
+    "focalLength": "70mm",
+    "aperture": "f/4",
+    "shutterSpeed": "1/4000s",
+    "iso": 800
+  },
+  "tags": []
+}

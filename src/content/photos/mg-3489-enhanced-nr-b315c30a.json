@@ -1,0 +1,43 @@
+{
+  "title": "Air Canada MAX Pan",
+  "alt": "An Air Canada Boeing 737 MAX 8 panned on the runway, sharp against a streaked blue-grey background.",
+  "date": "2025-10-10T06:37:47.050Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 4333,
+    "height": 2437,
+    "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAwCdASoYAA0APzmKulQvKaWjMAgB4CcJQBOgBDmO++687nIgAP4Ovl2O9DN2WFTsZETKpycpPWFDZystONPZKHAVEAAA",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/mg-3489-enhanced-nr-b315c30a/640.avif",
+        "webp": "https://images.edj-photo.com/photos/mg-3489-enhanced-nr-b315c30a/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/mg-3489-enhanced-nr-b315c30a/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/mg-3489-enhanced-nr-b315c30a/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/mg-3489-enhanced-nr-b315c30a/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/mg-3489-enhanced-nr-b315c30a/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/mg-3489-enhanced-nr-b315c30a/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/mg-3489-enhanced-nr-b315c30a/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "313mm",
+    "aperture": "f/6.3",
+    "shutterSpeed": "1/30s",
+    "iso": 200
+  },
+  "tags": []
+}

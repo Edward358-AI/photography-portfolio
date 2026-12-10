@@ -1,0 +1,33 @@
+{
+  "title": "Snowbird Solo Climb",
+  "alt": "A single Snowbirds jet climbing steeply with a curving white smoke trail behind it against a dark blue sky.",
+  "date": "2026-10-11T00:45:17.990Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 1717,
+    "height": 2575,
+    "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACQBACdASoYACQAPy2AtFOuqCUkNVgMAdAliWMAvVgWbNus2MGg1P0/I55dhAAA/sNCPQSwpE30gHy3bs1MzivNBA5y1hK7CxyI0yyl0vsrv1N08pbVNC0wAAA=",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-3127-4353662f/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3127-4353662f/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-3127-4353662f/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-3127-4353662f/1080.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "186mm",
+    "aperture": "f/5.6",
+    "shutterSpeed": "1/2000s",
+    "iso": 400
+  },
+  "tags": []
+}

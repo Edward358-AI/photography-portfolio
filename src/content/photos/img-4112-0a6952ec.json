@@ -1,0 +1,43 @@
+{
+  "title": "Navy E-6B Mercury",
+  "alt": "A white Navy E-6B Mercury, a four-engine Boeing 707-based jet, flying overhead against a blue sky.",
+  "date": "2026-10-10T18:15:42.660Z",
+  "category": "aviation",
+  "featured": false,
+  "image": {
+    "width": 4168,
+    "height": 2779,
+    "lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAwCdASoYABAAPzmGuVOvKSWisAgB4CcJQBUehDqu6PUzvQrQAAD+uNSkJRRCcGrRgSSeC+E3YcVx4u0AygOAOeEDIctbAAA=",
+    "variants": [
+      {
+        "width": 640,
+        "avif": "https://images.edj-photo.com/photos/img-4112-0a6952ec/640.avif",
+        "webp": "https://images.edj-photo.com/photos/img-4112-0a6952ec/640.webp"
+      },
+      {
+        "width": 1080,
+        "avif": "https://images.edj-photo.com/photos/img-4112-0a6952ec/1080.avif",
+        "webp": "https://images.edj-photo.com/photos/img-4112-0a6952ec/1080.webp"
+      },
+      {
+        "width": 1920,
+        "avif": "https://images.edj-photo.com/photos/img-4112-0a6952ec/1920.avif",
+        "webp": "https://images.edj-photo.com/photos/img-4112-0a6952ec/1920.webp"
+      },
+      {
+        "width": 3840,
+        "avif": "https://images.edj-photo.com/photos/img-4112-0a6952ec/3840.avif",
+        "webp": "https://images.edj-photo.com/photos/img-4112-0a6952ec/3840.webp"
+      }
+    ]
+  },
+  "exif": {
+    "camera": "Canon EOS R50",
+    "lens": "150.0-500.0 mm",
+    "focalLength": "213mm",
+    "aperture": "f/7.1",
+    "shutterSpeed": "1/3200s",
+    "iso": 640
+  },
+  "tags": []
+}
